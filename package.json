@@ -1,0 +1,13 @@
+{
+  "name": "preflight",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": { "dev": "next dev", "build": "next build" },
+  "dependencies": {
+    "next": "15.5.4",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "@babel/parser": "^7.26.0",
+    "fflate": "^0.8.2"
+  }
+}
