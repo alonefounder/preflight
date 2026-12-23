@@ -8,6 +8,10 @@ Preflight is a pre-ship checker for AI-generated projects. Paste a GitHub repo U
 - **Database row-level security left off** — Supabase tables generated with no RLS policies, or clients created with the service-role key
 - **Forms validated in the browser only** — POST endpoints that trust the request body
 - **Leftover debug or admin routes** — admin/debug/test pages reachable with no auth check
+- **XSS-prone rendering** — dangerouslySetInnerHTML / innerHTML / document.write sinks
+- **Dynamic code execution** — eval() or new Function() on runtime input
+- **Wide-open CORS** — wildcard origin combined with credentials
+- **SQL built by string concatenation** — queries that interpolate values instead of binding parameters
 
 Then it gives one plain-language verdict — **Ship**, **Fix first**, or **Do not ship** — a score out of 100, and every finding tied to the exact file and line with a suggested fix. It also keeps a **regression diff** against your last scan of the same project: anything that was safe before and is unsafe now gets flagged, catching the "fix one thing, break another" loop.
 

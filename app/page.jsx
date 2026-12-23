@@ -18,7 +18,7 @@ export default function Home() {
         </div>
       </section>
       <section className="grid">
-        <div className="card"><h3>Rule-based checks</h3><p>A fixed set of checks for the mistakes AI scaffolds keep shipping: secrets in client bundles, Supabase tables with row-level security off, POST endpoints that trust the body, admin and debug routes left reachable.</p></div>
+        <div className="card"><h3>Rule-based checks</h3><p>A fixed set of checks for the mistakes AI scaffolds keep shipping: secrets in client bundles, Supabase tables with row-level security off, POST endpoints that trust the body, admin and debug routes left reachable, XSS sinks, eval() on runtime input, wildcard CORS with credentials, and SQL built by concatenation.</p></div>
         <div className="card"><h3>Verdict, not a wall of lint</h3><p>One plain-language verdict — Ship, Fix first, or Do not ship — with every finding tied to the exact file and line, and a suggested fix you can paste.</p></div>
         <div className="card"><h3>Regression diff</h3><p>Compare against your last scan. Preflight flags anything that was safe before and is unsafe now: the "fix one thing, break another" loop, caught.</p></div>
       </section>
